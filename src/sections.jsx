@@ -130,7 +130,6 @@ export function Projects() {
               </div>
               <div className="card-foot">
                 <span className="course-tag">{p.course}</span>
-                {p.hasModels && <span className="model-flag"><Icon name="box" size={13} /> 3D models soon</span>}
               </div>
             </article>
           ))}

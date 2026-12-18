@@ -53,7 +53,7 @@ export function jumpTo(id) {
 export const DATA = {
   name: "Andrew Vega Sanchez",
   title: "Computer Engineer",
-  disciplines: ["Embedded Systems", "Signal Processing", "ML"],
+  disciplines: ["Validation & Test", "Embedded Systems", "Signal Processing"],
   summary: "Hardware you can touch, circuits you can build, problems you can't solve by just staring at a screen. A computer engineer drawn to digital design, signal processing, and the precision of semiconductor manufacturing.",
   email: "andrewvss2468@gmail.com",
   linkedin: "linkedin.com/in/andrewvss",
@@ -77,7 +77,7 @@ export const DATA = {
   featured: {
     title: "Wireless Indoor Localization System",
     course: "CSUB Senior Project · Fall 2025 – Spring 2026",
-    blurb: "A team-built real-time indoor positioning system that locates a device from Wi‑Fi RSSI alone — no GPS. Signal data is collected across a spatial grid, classified by ML, and stabilized through a Kalman pipeline. Demoed live at the Senior Engineering Expo, housed in the 3D-printed enclosures shown here.",
+    blurb: "A team-built real-time indoor positioning system that locates a device from Wi‑Fi RSSI alone — no GPS. Signal data is collected across a spatial grid, predicted by ML, and stabilized through a Kalman pipeline. Demoed live at the Senior Engineering Expo, housed in the 3D-printed enclosures shown here.",
     points: [
       "WiFi RSSI fingerprinting across a spatial grid",
       "KNN · Decision Tree · Random Forest · Neural Net classifiers",
@@ -96,7 +96,7 @@ export const DATA = {
     ],
   },
 
-  // Real projects from the resume. hasModels flags a future 3D viewer slot.
+  // Real projects from the resume.
   projects: [
     { title: "RC Car with Wireless Remote", discipline: "Digital Design · Embedded", icon: "car", course: "ECE 3220 — Digital Design with VHDL (team of 3)",
       blurb: "Control logic designed from truth tables, reduced to NAND form in Multisim, written in VHDL in Quartus II and verified with a testbench. The car took three hardware versions: a 74154 decoder with an H-bridge, then an HT12E/HT12D RF link that failed on battery power from noise and grounding, then Arduinos with an nRF24L01 radio, a 100 µF supply cap and a fixed channel away from Wi-Fi. Demoed live.",
@@ -118,7 +118,7 @@ export const DATA = {
 
   skills: [
     { group: "Languages", sub: "code // hdl", icon: "code-2", items: ["Python", "C", "C++", "MATLAB", "VHDL", "ARMv8 Asm", "MIPS Asm", "LabVIEW", "LaTeX"] },
-    { group: "EDA & HDL", sub: "design", icon: "circuit-board", items: ["Quartus II", "VHDL testbenches", "LabVIEW FPGA", "Multisim", "HDL co-design"] },
+    { group: "EDA & HDL", sub: "design", icon: "circuit-board", items: ["Quartus II", "VHDL testbenches", "LabVIEW FPGA", "Multisim"] },
     { group: "Signal Processing", sub: "dsp", icon: "audio-waveform", items: ["FIR / IIR", "FFT / DFT / DTFT", "z-transform", "Convolution", "Laplace", "Sampling"] },
     { group: "Machine Learning", sub: "ml", icon: "brain-circuit", items: ["KNN", "Decision Trees", "Random Forest", "Neural Nets", "k-means", "Feature selection"] },
     { group: "Wireless & Comms", sub: "rf", icon: "radio", items: ["OFDM", "MIMO", "Path loss", "Log-normal shadowing", "Rician fading", "Spread spectrum"] },
