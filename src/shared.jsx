@@ -54,7 +54,7 @@ export const DATA = {
   name: "Andrew Vega Sanchez",
   title: "Computer Engineer",
   disciplines: ["Embedded Systems", "Signal Processing", "ML"],
-  summary: "Hardware you can touch, circuits you can build, problems you can't solve by just staring at a screen. A computer engineer drawn to FPGA design, signal processing, and the precision of semiconductor manufacturing.",
+  summary: "Hardware you can touch, circuits you can build, problems you can't solve by just staring at a screen. A computer engineer drawn to digital design, signal processing, and the precision of semiconductor manufacturing.",
   email: "andrewvss2468@gmail.com",
   linkedin: "linkedin.com/in/andrewvss",
   github: "andrewsvega",
@@ -114,20 +114,20 @@ export const DATA = {
       blurb: "Predicted 2D position from Wi-Fi RSSI on a public 14,400-measurement WLAN dataset. Z-scored the features, removed 400 outliers by Mahalanobis distance, and tuned KNN, decision tree, random forest (80 trees) and neural network models with 5-fold cross-validation. The decision tree matched the forest and network at about 4.9 m error (R² 0.61) and ran about 10x faster than the forest. Adding all four access-point distances cut error to 4.33 m but took 78.5 s.",
       stack: ["MATLAB", "KNN", "Decision Tree", "Random Forest", "Neural Net"] },
   ],
-  moreProjects: { note: "Analog & digital circuit design, embedded systems (FSM traffic controller), OS & concurrency, and more — write-ups and 3D models on the way." },
+  moreProjects: { note: "Analog & digital circuit design, embedded systems (FSM traffic controller), OS & concurrency, and more — write-ups on the way." },
 
   skills: [
     { group: "Languages", sub: "code // hdl", icon: "code-2", items: ["Python", "C", "C++", "MATLAB", "VHDL", "ARMv8 Asm", "MIPS Asm", "LabVIEW", "LaTeX"] },
-    { group: "EDA & FPGA", sub: "design", icon: "circuit-board", items: ["Quartus II", "FPGA synthesis", "LabVIEW FPGA", "Multisim", "HDL co-design"] },
+    { group: "EDA & HDL", sub: "design", icon: "circuit-board", items: ["Quartus II", "VHDL testbenches", "LabVIEW FPGA", "Multisim", "HDL co-design"] },
     { group: "Signal Processing", sub: "dsp", icon: "audio-waveform", items: ["FIR / IIR", "FFT / DFT / DTFT", "z-transform", "Convolution", "Laplace", "Sampling"] },
     { group: "Machine Learning", sub: "ml", icon: "brain-circuit", items: ["KNN", "Decision Trees", "Random Forest", "Neural Nets", "k-means", "Feature selection"] },
     { group: "Wireless & Comms", sub: "rf", icon: "radio", items: ["OFDM", "MIMO", "Path loss", "Log-normal shadowing", "Rician fading", "Spread spectrum"] },
-    { group: "Hardware", sub: "lab // bench", icon: "cpu", items: ["NI ELVIS", "Arduino", "NRF24L01", "Oscilloscope", "Motor drivers", "3D CAD & printing"] },
+    { group: "Hardware", sub: "lab // bench", icon: "cpu", items: ["NI ELVIS", "Arduino", "nRF24L01", "Oscilloscope", "Motor drivers", "3D CAD & printing"] },
     { group: "Systems", sub: "arch", icon: "binary", items: ["CPU pipeline", "Cache architecture", "Virtual memory", "Scheduling", "Concurrency", "SIMD"] },
   ],
 
   experience: [
-    { when: "May 2026 — Present", role: "AI Training Contractor", org: "Handshake AI", note: "Evaluate and annotate AI-generated outputs for technical accuracy and logical reasoning across engineering and STEM. Apply subject-matter expertise in DSP, FPGA design, and applied ML to surface technical errors and produce high-quality training data." },
+    { when: "May 2026 — Present", role: "AI Training Contractor", org: "Handshake AI", note: "Evaluate and annotate AI-generated outputs for technical accuracy and logical reasoning across engineering and STEM. Apply subject-matter expertise in DSP, digital design, and applied ML to surface technical errors and produce high-quality training data." },
   ],
   education: {
     school: "California State University, Bakersfield",
