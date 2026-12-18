@@ -40,7 +40,7 @@ export function About() {
         <div className="about-grid">
           <div className="about-body t-body reveal">
             <p>Hardware you can touch, circuits you can build, problems you can't solve by just staring at a screen. That instinct toward <strong>building things</strong> — combined with a lifelong interest in how technology works at a fundamental level — is what led me to <strong>FPGA design, signal processing, and embedded systems</strong>.</p>
-            <p>I learn by making and measuring: collecting RSSI fingerprints across a hallway, tuning a Kalman filter until the estimate stops jittering, synthesizing VHDL to an FPGA stage by stage, then 3D-printing the enclosure it all lives in. What I find most compelling is <strong>semiconductor and chip manufacturing</strong> — the intersection of precision, physics, and engineering complexity that makes it one of the hardest things to pull off.</p>
+            <p>I learn by making and measuring: collecting RSSI fingerprints across a hallway, tuning a Kalman filter until the estimate stops jittering, writing VHDL and checking it against a testbench waveform, then 3D-printing the enclosure it all lives in. What I find most compelling is <strong>semiconductor and chip manufacturing</strong> — the intersection of precision, physics, and engineering complexity that makes it one of the hardest things to pull off.</p>
             <p>I graduated from <strong>Cal State Bakersfield in May 2026</strong> and am now doing AI training work at <strong>Handshake AI</strong>. I'm looking for roles where the engineering is as hands-on as it is technical — and I'm <strong>open to relocating anywhere in the US</strong>.</p>
           </div>
           <div className="about-side">
