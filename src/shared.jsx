@@ -60,7 +60,7 @@ export const DATA = {
   github: "andrewsvega",
 
   facts: [
-    { k: "Based in", v: "Mexico — <em>open to relocation anywhere</em>" },
+    { k: "Based in", v: "Mexico &amp; US · <em>open to relocating anywhere or remote</em>" },
     { k: "Currently", v: "AI Training @ <em>Handshake AI</em>" },
     { k: "Drawn to", v: "Semiconductor & <em>chip manufacturing</em>" },
     { k: "Status", v: "<em>Open</em> to full-time and contract roles" },
