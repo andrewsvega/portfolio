@@ -41,7 +41,7 @@ export function About() {
           <div className="about-body t-body reveal">
             <p>Hardware you can touch, circuits you can build, problems you can't solve by just staring at a screen. That instinct toward <strong>building things</strong> — combined with a lifelong interest in how technology works at a fundamental level — is what led me to <strong>digital design, signal processing, and embedded systems</strong>.</p>
             <p>I learn by making and measuring: collecting RSSI fingerprints across a hallway, tuning a Kalman filter until the estimate stops jittering, writing VHDL and checking it against a testbench waveform, then 3D-printing the enclosure it all lives in. What I find most compelling is <strong>semiconductor and chip manufacturing</strong> — the intersection of precision, physics, and engineering complexity that makes it one of the hardest things to pull off.</p>
-            <p>I graduated from <strong>Cal State Bakersfield in May 2026</strong> and am now doing AI training work at <strong>Handshake AI</strong>. I'm looking for roles where the engineering is as hands-on as it is technical — and I'm <strong>based in Mexico, open to relocating anywhere or working remotely</strong>.</p>
+            <p>I graduated from <strong>Cal State Bakersfield in May 2026</strong> and am now doing AI training work at <strong>Handshake AI</strong>. I'm looking for roles where the engineering is as hands-on as it is technical — and I'm <strong>based in Mexico and the US, open to relocating anywhere or working remotely</strong>.</p>
           </div>
           <div className="about-side">
             {DATA.facts.map((f, i) => (
@@ -237,7 +237,7 @@ export function Contact() {
       <div className="wrap">
         <span className="section-index reveal" style={{ justifyContent: "center" }}><b>05</b> / contact</span>
         <h2 className="t-h2 reveal d1">Let's build something that reads the physical world.</h2>
-        <p className="t-lead reveal d2" style={{ maxWidth: 560 }}>Open to full-time and contract roles in validation, test, and embedded systems, in Mexico, the US, or remote. The fastest way to reach me is email.</p>
+        <p className="t-lead reveal d2" style={{ maxWidth: 560 }}>Open to full-time and contract roles in validation, test, and embedded systems. The fastest way to reach me is email.</p>
         <div className="contact-links reveal d3">
           {links.map((l, i) => (
             <a className="contact-link" key={i} href={l.href} target="_blank" rel="noreferrer">

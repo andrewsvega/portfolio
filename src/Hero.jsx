@@ -161,7 +161,7 @@ export function Hero() {
           <div className="hero-copy">
             <div className="hero-status reveal in">
               <span className="dot-live" />
-              <span>Open to validation, test and embedded roles · Mexico, US or remote</span>
+              <span>Open to validation, test and embedded roles</span>
             </div>
             <h1 className="t-display reveal in d1">
               {DATA.name.split(" ").slice(0, 2).join(" ")}<br />
