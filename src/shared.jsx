@@ -80,7 +80,7 @@ export const DATA = {
     blurb: "A team-built real-time indoor positioning system that locates a device from Wi‑Fi RSSI alone — no GPS. Signal data is collected across a spatial grid, predicted by ML, and stabilized through a Kalman pipeline. Demoed live at the Senior Engineering Expo, housed in the 3D-printed enclosures shown here.",
     points: [
       "WiFi RSSI fingerprinting across a spatial grid",
-      "KNN · Decision Tree · Random Forest · Neural Net classifiers",
+      "KNN · Decision Tree · Random Forest · MLP models",
       "Per-beacon Kalman → alpha-trimmed smoothing → prediction",
       "2D constant-velocity Kalman for position stabilization",
       "Beat trilateration under real-world multipath",
