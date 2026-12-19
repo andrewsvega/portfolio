@@ -282,9 +282,6 @@ section { position: relative; }
 /* project card foot */
 .card-foot { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; padding-top: 4px; }
 .course-tag { font-family: var(--font-mono); font-size: var(--fs-micro); color: var(--fg-3); letter-spacing: 0.03em; }
-.model-flag { font-family: var(--font-mono); font-size: var(--fs-micro); color: var(--amber); display: inline-flex; align-items: center; gap: 5px;
-  border: 1px solid var(--amber-dim); background: var(--amber-faint); border-radius: var(--radius-pill); padding: 3px 8px; }
-.model-flag svg { width: 13px; height: 13px; }
 
 /* NQN venture card */
 .fact.venture { text-decoration: none; gap: 9px; }
