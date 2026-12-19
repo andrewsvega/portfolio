@@ -237,7 +237,7 @@ export function Contact() {
       <div className="wrap">
         <span className="section-index reveal" style={{ justifyContent: "center" }}><b>05</b> / contact</span>
         <h2 className="t-h2 reveal d1">Let's build something that reads the physical world.</h2>
-        <p className="t-lead reveal d2" style={{ maxWidth: 560 }}>Open to full-time and contract roles in validation, test, and embedded systems, in Mexico, the US, or remote. The fastest way to reach me is email.</p>
+        <p className="t-lead reveal d2" style={{ maxWidth: 560 }}>Open to full-time and contract roles in validation, test, and embedded systems. The fastest way to reach me is email.</p>
         <div className="contact-links reveal d3">
           {links.map((l, i) => (
             <a className="contact-link" key={i} href={l.href} target="_blank" rel="noreferrer">
